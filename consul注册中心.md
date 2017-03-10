@@ -60,23 +60,23 @@ http://cloud.spring.io/spring-cloud-consul/
 ##consul常用端口
 ports This is a nested object that allows setting the bind ports for the following keys:
 
-dns - The DNS server, -1 to disable. Default 8600.
-http - The HTTP API, -1 to disable. Default 8500.
-https - The HTTPS API, -1 to disable. Default -1 (disabled).
-serf_lan - The Serf LAN port. Default 8301.
-serf_wan - The Serf WAN port. Default 8302.
-server - Server RPC address. Default 8300. **（0.7版本为8400 ）**
+dns - The DNS server, -1 to disable. Default 8600.   
+http - The HTTP API, -1 to disable. Default 8500.     
+https - The HTTPS API, -1 to disable. Default -1 (disabled).      
+serf_lan - The Serf LAN port. Default 8301.    
+serf_wan - The Serf WAN port. Default 8302.       
+server - Server RPC address. Default 8300. **（0.7版本为8400 ）**      
 
 
 Consul0.7.*启动信息分析：包含启动模式，常用端口信息
-Consul agent running!
-       Version: 'v0.7.2'
-     Node name: 'wuhy2wwx4389991'
-    Datacenter: 'dc1'
-        Server: true (bootstrap: false)
-   Client Addr: 127.0.0.1 (HTTP: 8500, HTTPS: -1, DNS: 8600, RPC: 8400)
-  Cluster Addr: 127.0.0.1 (LAN: 8301, WAN: 8302)
-Gossip encrypt: false, RPC-TLS: false, TLS-Incoming: false
+Consul agent running!     
+       Version: 'v0.7.2'       
+     Node name: 'wuhy2wwx4389991'       
+    Datacenter: 'dc1'      
+        Server: true (bootstrap: false)      
+   Client Addr: 127.0.0.1 (HTTP: 8500, HTTPS: -1, DNS: 8600, RPC: 8400)    
+  Cluster Addr: 127.0.0.1 (LAN: 8301, WAN: 8302)       
+Gossip encrypt: false, RPC-TLS: false, TLS-Incoming: false      
 
 
 ##相关资料
