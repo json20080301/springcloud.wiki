@@ -97,6 +97,9 @@ consul客户端工具 https://www.consul.io/downloads_tools.html
 
 嵌入式consul https://github.com/pszymczyk/embedded-consul
 
+
+http://cloud.spring.io/spring-cloud-consul/
+
 SPRING CLOUD教程 ：https://github.com/liaokailin/springcloud/blob/master/note/3.eureka.md
 
 SPRING CLOUD教程 ：http://git.oschina.net/didispace/SpringCloud-Learning
