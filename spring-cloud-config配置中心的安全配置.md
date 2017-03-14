@@ -36,10 +36,12 @@ spring:
 ```
 
 ### spring-cloud-config 的REST 要求进行用户名密码鉴权
-* 服务端
+* 服务端  
+
 application.yml配置文件中添加 
- ```
-security.user.password: db1ab002-1fba-476d-a421-22113355
+```
+security.user.password: mysecret
+
 ```  
 
 pom.xml 中添加
@@ -59,7 +61,7 @@ bootstrap.yml
 spring:
   cloud:
     config:
-     uri: https://user:secret@myconfig.mycompany.com   
+     uri: https://user:mysecret@myconfig.mycompany.com   
 
 ```
 ### spring-cloud-config 中的配置信息以密文存储方式      
