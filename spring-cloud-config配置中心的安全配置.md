@@ -73,6 +73,9 @@ To configure a symmetric key you just need to set encrypt.key to a secret String
 ```
 encrypt.key: foo
 ```
+   to use the encryption and decryption features you need the full-strength JCE installed in your JVM (it’s not there by default).   
+
+http://projects.spring.io/spring-cloud/spring-cloud.html#_encryption_and_decryption
 
 2.使用 /encrypt rest服务进行加密 （REST工具 https://www.getpostman.com/）
 ```
